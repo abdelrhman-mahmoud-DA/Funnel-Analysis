@@ -52,7 +52,7 @@ the primary leak point in the funnel.
 
 ---
 
-## Key Finding 2: Convesion by Channel
+## Key Finding 2: Conversion by Channel
 
 | channel | conversion_rate |
 |---------|-------------------|
@@ -70,7 +70,7 @@ rather than paid acquisition.
 
 ---
 
-## Key Finding 4: Conversion by Devices
+## Key Finding 3: Conversion by Devices
 
 | device  | conversion_rate |
 |---------|-------------------|
@@ -85,7 +85,7 @@ ahead of desktop (1.05%) and tablet (1.02%). This is notable since mobile checko
 often a weaker experience in real-world e-commerce — worth validating 
 if this pattern holds with real data.
 
-## Key Finding 5: Conversion by Product Category
+## Key Finding 4: Conversion by Product Category
 
 | product_category | conversion_rate |
 |-------------------|-------------------|
